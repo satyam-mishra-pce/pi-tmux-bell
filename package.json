@@ -1,0 +1,39 @@
+{
+  "name": "pi-tmux-bell",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Pi extension that rings the terminal bell when a task completes or needs input — perfect for tmux notifications",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "tmux",
+    "terminal-bell",
+    "notification"
+  ],
+  "author": "satyam-mishra-pce",
+  "homepage": "https://github.com/satyam-mishra-pce/pi-tmux-bell#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satyam-mishra-pce/pi-tmux-bell.git"
+  },
+  "bugs": {
+    "url": "https://github.com/satyam-mishra-pce/pi-tmux-bell/issues"
+  },
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.80.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
